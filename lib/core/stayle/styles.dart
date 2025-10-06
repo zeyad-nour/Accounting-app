@@ -1,28 +1,20 @@
 import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart';
 
 abstract class Style {
-  // ignore: constant_identifier_names
-  static const TextStyle14 = TextStyle(
-    fontSize: 14,
-    fontWeight: FontWeight.normal,
-  );
-  // ignore: constant_identifier_names
-  static const TextStyle16 = TextStyle(
+  static const textStyle16 = TextStyle(
     fontSize: 16,
+    fontWeight: FontWeight.w700,
+    fontFamily: 'Tajawal',
+    color: Colors.black
+  );
+
+  static const textStyle24 = TextStyle(
+    fontSize: 24,
     fontWeight: FontWeight.w500,
+    fontFamily: 'Tajawal',
+        color: Colors.black
+
   );
-  // ignore: constant_identifier_names
-  static const TextStyle18 = TextStyle(
-    fontSize: 18,
-    fontWeight: FontWeight.w600,
-  );
-  // ignore: constant_identifier_names
-  static const TextStyle20 = TextStyle(
-    fontSize: 20,
-    fontWeight: FontWeight.normal,
-  );
-  static const TextStyle30 = TextStyle(
-    fontSize: 30,
-    fontWeight: FontWeight.normal,
-  );
+  
 }

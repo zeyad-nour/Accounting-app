@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application_1/constant.dart';
+import 'package:flutter_application_1/core/stayle/styles.dart';
 
 class Formfieldlogin extends StatelessWidget {
   final String hint;
@@ -11,10 +13,14 @@ class Formfieldlogin extends StatelessWidget {
       height: 64,
       child: TextFormField(
         decoration: InputDecoration(
-          border: OutlineInputBorder(
-            borderRadius: BorderRadius.circular(18),
+          fillColor: AppColors.formFieldColor,
+          filled: true,
+          border: OutlineInputBorder(borderRadius: BorderRadius.circular(18)),
+          hintText: hint,
+          hintStyle: Style.textStyle16.copyWith(
+            fontWeight: FontWeight.w700,
+            color: AppColors.hintColorInForm,
           ),
-          hintText: hint, 
         ),
       ),
     );
