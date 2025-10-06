@@ -26,11 +26,18 @@ class _PasswordFormFieldState extends State<PasswordFormField> {
         decoration: InputDecoration(
           fillColor: AppColors.formFieldColor,
           filled: true,
-          border: OutlineInputBorder(borderRadius: BorderRadius.circular(18)),
+          border: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(16),
+            borderSide: BorderSide.none,
+          ),
           hintText: widget.hint,
           hintStyle: Style.textStyle16.copyWith(
             fontWeight: FontWeight.w700,
             color: AppColors.hintColorInForm,
+          ),
+          focusedBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(16),
+            borderSide: BorderSide(width: 0.1),
           ),
           prefixIcon: IconButton(
             icon: Icon(

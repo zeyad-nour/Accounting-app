@@ -15,11 +15,18 @@ class Formfieldlogin extends StatelessWidget {
         decoration: InputDecoration(
           fillColor: AppColors.formFieldColor,
           filled: true,
-          border: OutlineInputBorder(borderRadius: BorderRadius.circular(18)),
+          border: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(16),
+            borderSide: BorderSide.none,
+          ),
           hintText: hint,
           hintStyle: Style.textStyle16.copyWith(
             fontWeight: FontWeight.w700,
             color: AppColors.hintColorInForm,
+          ),
+          focusedBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(16),
+            borderSide: BorderSide(width: 0.1),
           ),
         ),
       ),

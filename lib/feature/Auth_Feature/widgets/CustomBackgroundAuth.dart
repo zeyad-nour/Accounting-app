@@ -1,6 +1,7 @@
 // ignore_for_file: file_names
 
 import 'package:flutter/material.dart';
+import 'package:flutter_application_1/core/stayle/styles.dart';
 import 'package:flutter_application_1/core/utils/assets.dart';
 
 class CustomBackground extends StatelessWidget {
@@ -12,7 +13,6 @@ class CustomBackground extends StatelessWidget {
   Widget build(BuildContext context) {
     return Stack(
       children: [
-        // الخلفية بالصور
         Positioned(
           width: 101,
           height: 36,
@@ -61,9 +61,8 @@ class CustomBackground extends StatelessWidget {
             padding: EdgeInsets.only(bottom: 20),
             child: Text(
               "All Rights for World Tech Company",
-              style: TextStyle(
-                fontSize: 14,
-                color: Colors.black54,
+              style: Style.textStyle16.copyWith(
+                fontSize: 12,
                 fontWeight: FontWeight.w500,
               ),
             ),
